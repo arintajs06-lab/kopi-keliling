@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "159778618430",
+    "project_id": "racik-rute",
+    "storage_bucket": "racik-rute.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:159778618430:android:4d9b03c083132e2782256f",
+        "android_client_info": {
+          "package_name": "com.example.kopi_keliling_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD2rQSP7pErLtg3_pJy96hxrKqw985r1yc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,256 @@
+{
+  "__collections__": {
+    "branches": {
+      "VN": {
+        "name": "Vietnam – Hồ Chí Minh City",
+        "country": "Vietnam",
+        "currency": "VND",
+        "currencySymbol": "₫",
+        "timezone": "Asia/Ho_Chi_Minh",
+        "adminEmail": "admin@coffeevn.vn",
+        "active": true,
+        "paymentMethods": ["Tiền Mặt", "MoMo", "ZaloPay", "ShopeePay", "VietQR"]
+      },
+      "ID": {
+        "name": "Indonesia – Jakarta",
+        "country": "Indonesia",
+        "currency": "IDR",
+        "currencySymbol": "Rp",
+        "timezone": "Asia/Jakarta",
+        "adminEmail": "admin@kopikeliling.id",
+        "active": false,
+        "paymentMethods": ["Cash", "QRIS", "ShopeePay"]
+      }
+    },
+    "settings": {
+      "sales_target": {
+        "dailyTarget": 2000000,
+        "bonusPerGelas": 5000,
+        "currency": "VND",
+        "branchId": "VN"
+      }
+    },
+    "routes": {
+      "route_benhthanh": {
+        "name": "Bến Thành Market",
+        "lat": 10.772461,
+        "lng": 106.698055,
+        "distance": "0.8 km",
+        "eta": "5 phút",
+        "crowd": "Cao",
+        "districtName": "Quận 1",
+        "branchId": "VN",
+        "permitRequired": true
+      },
+      "route_quan3": {
+        "name": "Văn phòng Quận 3",
+        "lat": 10.781808,
+        "lng": 106.686553,
+        "distance": "1.5 km",
+        "eta": "10 phút",
+        "crowd": "Cao",
+        "districtName": "Quận 3",
+        "branchId": "VN",
+        "permitRequired": false
+      },
+      "route_binhthanh": {
+        "name": "Đại học Bình Thạnh",
+        "lat": 10.812543,
+        "lng": 106.714168,
+        "distance": "2.3 km",
+        "eta": "15 phút",
+        "crowd": "Trung bình",
+        "districtName": "Bình Thạnh",
+        "branchId": "VN",
+        "permitRequired": false
+      },
+      "route_govap": {
+        "name": "Công viên Gò Vấp",
+        "lat": 10.838400,
+        "lng": 106.672600,
+        "distance": "3.1 km",
+        "eta": "20 phút",
+        "crowd": "Trung bình",
+        "districtName": "Gò Vấp",
+        "branchId": "VN",
+        "permitRequired": false
+      }
+    },
+    "users": {
+      "admin_vn": {
+        "email": "admin@coffeevn.vn",
+        "name": "Admin RacikRute Vietnam",
+        "role": "admin",
+        "branchId": "VN"
+      },
+      "driver_nguyen": {
+        "email": "nguyen@coffeevn.vn",
+        "name": "Nguyễn Văn An",
+        "role": "driver",
+        "password": "driver123",
+        "platMotor": "51G-123.45",
+        "areaRute": "Quận 1 & Quận 3",
+        "vehicleType": "motor",
+        "branchId": "VN",
+        "districtPermit": "Q1-2024-001",
+        "securityPin": "123456",
+        "stockByMenu": {
+          "Cà Phê Sữa Đá": 50,
+          "Cà Phê Đen": 50,
+          "Cà Phê Muối": 50,
+          "Cà Phê Cốt Dừa": 50
+        }
+      },
+      "driver_tran": {
+        "email": "tran@coffeevn.vn",
+        "name": "Trần Thị Lan",
+        "role": "driver",
+        "password": "driver123",
+        "platMotor": "51H-678.90",
+        "areaRute": "Bình Thạnh & Gò Vấp",
+        "vehicleType": "motor",
+        "branchId": "VN",
+        "districtPermit": "BT-2024-002",
+        "securityPin": "123456",
+        "stockByMenu": {
+          "Cà Phê Sữa Đá": 50,
+          "Cà Phê Đen": 50,
+          "Cà Phê Muối": 50,
+          "Cà Phê Cốt Dừa": 50
+        }
+      }
+    },
+    "coffee_stock": {
+      "driver_nguyen": {
+        "driverName": "Nguyễn Văn An",
+        "platMotor": "51G-123.45",
+        "vehicleType": "motor",
+        "branchId": "VN",
+        "areaRute": "Quận 1 & Quận 3",
+        "items": {
+          "Cà Phê Sữa Đá": {"name": "Cà Phê Sữa Đá", "initial": 50, "current": 50, "unit": "ly"},
+          "Cà Phê Đen":    {"name": "Cà Phê Đen",    "initial": 50, "current": 50, "unit": "ly"},
+          "Cà Phê Muối":   {"name": "Cà Phê Muối",   "initial": 50, "current": 50, "unit": "ly"},
+          "Cà Phê Cốt Dừa":{"name": "Cà Phê Cốt Dừa","initial": 50, "current": 50, "unit": "ly"}
+        }
+      },
+      "driver_tran": {
+        "driverName": "Trần Thị Lan",
+        "platMotor": "51H-678.90",
+        "vehicleType": "motor",
+        "branchId": "VN",
+        "areaRute": "Bình Thạnh & Gò Vấp",
+        "items": {
+          "Cà Phê Sữa Đá": {"name": "Cà Phê Sữa Đá", "initial": 50, "current": 50, "unit": "ly"},
+          "Cà Phê Đen":    {"name": "Cà Phê Đen",    "initial": 50, "current": 50, "unit": "ly"},
+          "Cà Phê Muối":   {"name": "Cà Phê Muối",   "initial": 50, "current": 50, "unit": "ly"},
+          "Cà Phê Cốt Dừa":{"name": "Cà Phê Cốt Dừa","initial": 50, "current": 50, "unit": "ly"}
+        }
+      }
+    },
+    "orders": {
+      "order_001": {
+        "driverId": "driver_nguyen",
+        "driverName": "Nguyễn Văn An",
+        "customerName": "Anh Minh",
+        "items": {"Cà Phê Sữa Đá": 2, "Cà Phê Đen": 1, "Cà Phê Muối": 0, "Cà Phê Cốt Dừa": 0},
+        "extraShot": false,
+        "condensedMilk": true,
+        "lessSugar": false,
+        "paymentMethod": "MoMo",
+        "subtotal": 70000,
+        "addon": 0,
+        "total": 70000,
+        "branchId": "VN",
+        "currency": "VND",
+        "districtName": "Quận 1",
+        "createdAt": "2026-06-11T05:00:00.000Z"
+      },
+      "order_002": {
+        "driverId": "driver_nguyen",
+        "driverName": "Nguyễn Văn An",
+        "customerName": "Chị Hoa",
+        "items": {"Cà Phê Sữa Đá": 0, "Cà Phê Đen": 0, "Cà Phê Muối": 2, "Cà Phê Cốt Dừa": 1},
+        "extraShot": true,
+        "condensedMilk": false,
+        "lessSugar": false,
+        "paymentMethod": "ShopeePay",
+        "subtotal": 95000,
+        "addon": 5000,
+        "total": 100000,
+        "branchId": "VN",
+        "currency": "VND",
+        "districtName": "Quận 3",
+        "createdAt": "2026-06-11T06:00:00.000Z"
+      },
+      "order_003": {
+        "driverId": "driver_tran",
+        "driverName": "Trần Thị Lan",
+        "customerName": "Em Tuấn",
+        "items": {"Cà Phê Sữa Đá": 3, "Cà Phê Đen": 0, "Cà Phê Muối": 0, "Cà Phê Cốt Dừa": 2},
+        "extraShot": false,
+        "condensedMilk": true,
+        "lessSugar": true,
+        "paymentMethod": "Tiền Mặt",
+        "subtotal": 145000,
+        "addon": 0,
+        "total": 145000,
+        "branchId": "VN",
+        "currency": "VND",
+        "districtName": "Bình Thạnh",
+        "createdAt": "2026-06-11T06:30:00.000Z"
+      },
+      "order_004": {
+        "driverId": "driver_tran",
+        "driverName": "Trần Thị Lan",
+        "customerName": "Bạn Linh",
+        "items": {"Cà Phê Sữa Đá": 2, "Cà Phê Đen": 2, "Cà Phê Muối": 1, "Cà Phê Cốt Dừa": 0},
+        "extraShot": false,
+        "condensedMilk": false,
+        "lessSugar": false,
+        "paymentMethod": "ZaloPay",
+        "subtotal": 130000,
+        "addon": 0,
+        "total": 130000,
+        "branchId": "VN",
+        "currency": "VND",
+        "districtName": "Gò Vấp",
+        "createdAt": "2026-06-11T06:50:00.000Z"
+      },
+      "order_005": {
+        "driverId": "driver_nguyen",
+        "driverName": "Nguyễn Văn An",
+        "customerName": "Văn phòng Tầng 5",
+        "items": {"Cà Phê Sữa Đá": 5, "Cà Phê Đen": 0, "Cà Phê Muối": 0, "Cà Phê Cốt Dừa": 0},
+        "extraShot": false,
+        "condensedMilk": true,
+        "lessSugar": false,
+        "paymentMethod": "VietQR",
+        "subtotal": 125000,
+        "addon": 0,
+        "total": 125000,
+        "branchId": "VN",
+        "currency": "VND",
+        "districtName": "Quận 1",
+        "createdAt": "2026-06-10T05:00:00.000Z"
+      },
+      "order_006": {
+        "driverId": "driver_tran",
+        "driverName": "Trần Thị Lan",
+        "customerName": "Nhóm sinh viên",
+        "items": {"Cà Phê Sữa Đá": 2, "Cà Phê Đen": 2, "Cà Phê Muối": 2, "Cà Phê Cốt Dừa": 2},
+        "extraShot": false,
+        "condensedMilk": false,
+        "lessSugar": false,
+        "paymentMethod": "MoMo",
+        "subtotal": 220000,
+        "addon": 0,
+        "total": 220000,
+        "branchId": "VN",
+        "currency": "VND",
+        "districtName": "Bình Thạnh",
+        "createdAt": "2026-06-09T07:00:00.000Z"
+      }
+    }
+  }
+}
